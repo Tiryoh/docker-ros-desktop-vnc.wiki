@@ -18,3 +18,8 @@ Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workfl
     * snapshot
         * [`melodic-20200212T0927`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/melodic-20200212T0927/images/sha256-0f5ce07bd71fd07bba6b82d9999a697bc2451e98bffc6ff7e7639102fe35a8ce)
 
+
+## [`kinetic`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/kinetic/Dockerfile)
+
+<!-- add kinetic msg after this line -->
+
