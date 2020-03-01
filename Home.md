@@ -37,6 +37,11 @@ Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workfl
 ## [`kinetic`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/kinetic/Dockerfile)
 
 <!-- add kinetic msg after this line -->
+* `24c0595bcdf3`
+    * uploaded on 2020-03-01T02:15+00:00
+        * https://github.com/Tiryoh/docker_ros-desktop-vnc/runs/477361917
+    * snapshot
+        * [`kinetic-20200301T0214`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/kinetic-20200301T0214/images/sha256-24c0595bcdf35d8b111660e0192d81cbeaf27657c3763d54451f3bf3d03f954f)
 * `e44892b84f8b`
     * uploaded on 2020-02-23T02:15+00:00
         * https://github.com/Tiryoh/docker_ros-desktop-vnc/runs/462607345
