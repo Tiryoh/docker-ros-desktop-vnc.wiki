@@ -7,6 +7,11 @@ Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workfl
 ## [`noetic`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/noetic/Dockerfile)
 
 <!-- add noetic msg after this line -->
+* `fbe321a3b2d6`
+    * uploaded on 2020-06-14T02:24+00:00
+        * https://github.com/Tiryoh/docker_ros-desktop-vnc/runs/769168679
+    * snapshot
+        * [`noetic-20200614T0224`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/noetic-20200614T0224/images/sha256-fbe321a3b2d6e2f9245fc55c6fec1d1b9eff9f267742bfecfa080c25130a0329)
 * `6eebb569edc2`
     * uploaded on 2020-06-07T02:24+00:00
         * https://github.com/Tiryoh/docker_ros-desktop-vnc/runs/746281014
