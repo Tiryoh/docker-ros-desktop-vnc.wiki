@@ -46,6 +46,11 @@ Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workfl
 ## [`latest`, `melodic`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/melodic/Dockerfile)
 
 <!-- add melodic msg after this line -->
+* `04568e35badc`
+    * uploaded on 2020-07-05T02:27+00:00
+        * https://github.com/Tiryoh/docker_ros-desktop-vnc/runs/837869911
+    * snapshot
+        * [`melodic-20200705T0227`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/melodic-20200705T0227/images/sha256-04568e35badc59fd09c8422a6ea49b18ea460bb223cc28eff7e94cb487afbe98)
 * `6e33857acd15`
     * uploaded on 2020-06-28T02:31+00:00
         * https://github.com/Tiryoh/docker_ros-desktop-vnc/runs/815040747
