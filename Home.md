@@ -527,3 +527,8 @@ Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workfl
     * snapshot
         * [`kinetic-20200213T1043`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/kinetic-20200213T1043/images/sha256-9965a60cf55f968698c3a34fb3ebbd4ebfb375310835a3a2beee15bf098202d9)
 
+
+## [`noetic-testing`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/noetic-testing/Dockerfile)
+
+<!-- add noetic-testing msg after this line -->
+
