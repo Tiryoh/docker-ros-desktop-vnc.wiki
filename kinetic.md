@@ -11,6 +11,11 @@ Dockerfile: https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/kinetic
 ## [`kinetic`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/kinetic/Dockerfile)
 
 <!-- add kinetic msg after this line -->
+* `313154b9965b`
+    * uploaded on 2020-11-01T02:24+00:00
+        * https://github.com/Tiryoh/docker-ros-desktop-vnc/runs/1337343035
+    * snapshot
+        * [`kinetic-20201101T0218`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/kinetic-20201101T0218/images/sha256-313154b9965bd6d0e0b1a0890aec7e54c9b9e8c2fff36896f384caf30627f935)
 * `634caa57ae15`
     * uploaded on 2020-10-25T02:29+00:00
         * https://github.com/Tiryoh/docker-ros-desktop-vnc/runs/1303753780
