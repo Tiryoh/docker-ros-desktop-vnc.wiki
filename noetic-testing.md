@@ -11,6 +11,11 @@ Dockerfile: https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/noetic-
 ## [`noetic-testing`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/noetic-testing/Dockerfile)
 
 <!-- add noetic-testing msg after this line -->
+* `65bfeef962be`
+    * uploaded on 2021-04-18T12:59+00:00
+        * 
+    * snapshot
+        * [`noetic-testing-20210418T1254`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/noetic-testing-20210418T1254/images/sha256-65bfeef962be290a70f3a9c6854de9a2fe82f189626cee32a2844bdd57b54f13)
 * `a6e83618f96f`
     * uploaded on 2021-04-11T02:51+00:00
         * https://github.com/Tiryoh/docker-ros-desktop-vnc/runs/2315294240
