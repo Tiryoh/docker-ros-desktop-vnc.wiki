@@ -16,4 +16,4 @@ Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workfl
 
 ### testing
 
-* [Noetic Ninjemys](noetic-testing)
+* [Noetic Ninjemys (`noetic-testing`)](noetic-testing)
