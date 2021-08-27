@@ -8,9 +8,11 @@ Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workfl
 
 ### main
 
-* [Kinetic Kame](kinetic)
-* [Melodic Morenia (latest)](melodic)
-* [Noetic Ninjemys](noetic)
+* [Kinetic Kame (`kinetic`)](kinetic)
+* [Melodic Morenia (`melodic`)](melodic)
+* [Melodic Morenia (`melodic-arm64`)](melodic-arm64)
+* [Noetic Ninjemys (`noetic`, `latest`)](noetic)
+* [Noetic Ninjemys (`noetic-arm64`)](noetic-arm64)
 
 ### testing
 
