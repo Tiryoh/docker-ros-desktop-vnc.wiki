@@ -11,6 +11,11 @@ Dockerfile: https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/melodic
 ## [`melodic-arm64`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/melodic-arm64/Dockerfile)
 
 <!-- add melodic-arm64 msg after this line -->
+* `99fb71ef2587`
+    * uploaded on 2021-11-14T02:44+00:00
+        * 
+    * snapshot
+        * [`melodic-arm64-20211114T0240`](https://hub.docker.com/layers/tiryoh/ros-desktop-vnc/melodic-arm64-20211114T0240/images/sha256-99fb71ef25876f381d0e5def225e7d38666c65e4a7dce537caba4e4a7c58752d)
 * `53385e8ba1a7`
     * uploaded on 2021-11-07T02:52+00:00
         * 
