@@ -4,13 +4,13 @@ unofficial Docker image to provide HTML5 VNC interface to access Ubuntu LXDE + R
 
 Docker Hub: https://hub.docker.com/r/tiryoh/ros-desktop-vnc/tags?page=1&name=noetic
 
-Build Log: https://github.com/Tiryoh/docker_ros-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
+Build Log: https://github.com/Tiryoh/docker-ros-desktop-vnc/actions?query=workflow%3A%22Publish+to+Registry%22
 
-Dockerfile: https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/noetic/Dockerfile
+Dockerfile: https://github.com/Tiryoh/docker-ros-desktop-vnc/tree/master/noetic/Dockerfile
 
-## [`noetic`](https://github.com/Tiryoh/docker_ros-desktop-vnc/tree/master/noetic/Dockerfile)
+## [`noetic-amd64`](https://github.com/Tiryoh/docker-ros-desktop-vnc/tree/master/noetic/Dockerfile)
 
-<!-- add noetic msg after this line -->
+<!-- add noetic-amd64 msg after this line -->
 * `3034a737114c`
     * uploaded on 2022-01-02T02:50+00:00
         * 
