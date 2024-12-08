@@ -8,6 +8,11 @@ Build Log
 ## [`noetic`](https://github.com/Tiryoh/docker-ros-desktop-vnc/tree/master/noetic/Dockerfile)
 
 <!-- add noetic msg after this line -->
+* `e5b3ad7bd083`
+    * uploaded on 2024-12-08T05:00+00:00
+        * https://github.com/Tiryoh/docker-ros-desktop-vnc/actions/runs/12218747052/job/34084605093
+    * snapshot
+        * [`noetic-20241208T0`](https://hub.docker.com/r/tiryoh/ros-desktop-vnc/tags?page=1&name=noetic-20241208T0)
 * `8b1cceccfab4`
     * uploaded on 2024-12-01T05:05+00:00
         * https://github.com/Tiryoh/docker-ros-desktop-vnc/actions/runs/12102198169/job/33743001363
