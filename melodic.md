@@ -8,6 +8,13 @@ Build Log
 ## [`melodic`](https://github.com/Tiryoh/docker-ros-desktop-vnc/tree/master/melodic/Dockerfile)
 
 <!-- add melodic msg after this line -->
+* `cbe70183d400`
+    * uploaded on 2025-07-06T05:43+00:00
+        * https://github.com/Tiryoh/docker-ros-desktop-vnc/actions/runs/16095219441/job/45417228793
+    * snapshot
+        * [`melodic-20250706T0
+melodic-20250706T0`](https://hub.docker.com/r/tiryoh/ros-desktop-vnc/tags?page=1&name=melodic-20250706T0
+melodic-20250706T0)
 * `e91bed41b780`
     * uploaded on 2025-06-29T05:45+00:00
         * https://github.com/Tiryoh/docker-ros-desktop-vnc/actions/runs/15951453008/job/44992090906
